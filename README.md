@@ -7,20 +7,23 @@ I enjoy building practical software and exploring technologies across web develo
 
 <p align="left">
   <a href="https://github.com/kafando2000?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
+    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my top repositories" />
   </a>
 </p>
-<p align="left">
+<p align="center">
+
   <a href="https://github.com/kafando2000/SmartInventoryHub">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kafando2000&repo=SmartInventoryHub&hide_border=true" />
+    <img src="https://img.shields.io/badge/SmartInventoryHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="SmartInventoryHub" />
   </a>
+
   <a href="https://github.com/kafando2000/ConfidentVotesAPI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kafando2000&repo=ConfidentVotesAPI&hide_border=true" />
+    <img src="https://img.shields.io/badge/ConfidentVotesAPI-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="ConfidentVotesAPI" />
   </a>
-  </a>
+
   <a href="https://github.com/kafando2000/EaseEventApp">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kafando2000&repo=EaseEventApp&hide_border=true" />
+    <img src="https://img.shields.io/badge/EaseEventApp-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="EaseEventApp" />
   </a>
+
 </p>
 
 ## 👨‍💻 About Me
