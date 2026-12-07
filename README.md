@@ -49,10 +49,8 @@ I enjoy building practical software and exploring technologies across web develo
 
 ## 📊 GitHub Overview
 
-<p align="center">
-  <img src="https://ghstats.dev/api/card?username=kafando2000" alt="Kafando's GitHub statistics" />
-  <img src="https://ghstats.dev/api/langs?username=kafando2000" alt="Most-used languages" />
-</p>
+ <img src="https://github-readme-stats.vercel.app/api?username=kafando2000&show_icons=true&hide_border=true" alt="Kafando's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kafando2000&layout=compact&hide_border=true" alt="Most-used languages" />
 
 ## 🚀 Projects
 
